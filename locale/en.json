@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Code Simplifier",
+    "description": "Registers the code-simplifier skill, which simplifies code changed in the current session while keeping behavior identical and reports the verification it actually ran. Ask for it in plain language, such as \"simplify what I just changed\"; the skill then appears in the skill catalog. It adds no tools, commands, panels, or settings, and stopping the plugin removes the skill."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "dsh-code-simplifier",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "DeepSeek Harness bundle that registers the code-simplifier skill: simplify recently changed code without changing behavior.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "skill",
+    "simplify",
+    "refactor"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "yidasanqian",
+    "url": "https://github.com/yidasanqian"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yidasanqian/dsh-code-simplifier.git"
+  },
+  "homepage": "https://github.com/yidasanqian/dsh-code-simplifier#readme",
+  "bugs": {
+    "url": "https://github.com/yidasanqian/dsh-code-simplifier/issues"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills",
+    "locale/*.json",
+    "icon.svg",
+    "assets/icon-180.png",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
